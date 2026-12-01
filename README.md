@@ -2,38 +2,6 @@
   <img src="welcome_to_github.png" alt="Welcome to Piotr's Otta github" title="Welcome to Piotr's Otta github" height="200" />
 </p>
 
-<div align="center">
-  <picture>
-    <source
-      height=140
-      srcset="https://github-readme-stats.vercel.app/api?username=PiotrOtta&hide=issues&theme=one_dark_pro&show_icons=true&hide_border=true&rank_icon=github"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      height=140
-      srcset="https://github-readme-stats.vercel.app/api?username=PiotrOtta&hide=issues&theme=catppuccin_latte&show_icons=true&hide_border=true&rank_icon=github"
-      media="(prefers-color-scheme: light)"
-    />
-    <img height=140 src="https://github-readme-stats.vercel.app/api?username=PiotrOtta&hide=issues&theme=one_dark_pro&show_icons=true&hide_border=true&rank_icon=github" />
-  </picture>
-  <!-- In case you're referencing this readme file, in above urls it is impossible to add commas to hide parameter. It works for normal img and source but not in picture tag.-->
-  <!-- TLDR: &hide=issues,contrib ✖️(don't work) | &hide=issues ✔️ (works) -->
-
-  <picture>
-    <source
-      height=140
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PiotrOtta&size_weight=0.5&count_weight=0.5&theme=one_dark_pro&layout=compact&card_width=300&hide_border=true"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      height=140
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=PiotrOtta&size_weight=0.5&count_weight=0.5&theme=catppuccin_latte&layout=compact&card_width=300&hide_border=true"
-      media="(prefers-color-scheme: light)"
-    />
-    <img height=140 src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiotrOtta&size_weight=0.5&count_weight=0.5&theme=one_dark_pro&layout=compact&card_width=300&hide_border=true" />
-  </picture>
-</div>
-
 <br />
 
 <p align="center" id="about_me">
@@ -95,17 +63,17 @@ And here are technologies I used quite recently:
 
 <br /><br />
 
-<p align="center" id="showcase">
+<!-- <p align="center" id="showcase">
   <img src="showcase.png" alt="Showcase of some of my work" title="Showcase of some of my work" height="100" /> <br />
   <img src="buffMario.gif" align=center height=80 alt="Source: My repo -> MuscleMario game" title="Source: My repo -> MuscleMario game"/>
   WIP 🚧 I will update this section when portfolio app is finished.
   <br />
-</p>
+</p> -->
 
 <br />
 <p align="center" id="learing_or_working">
   <img src="what_currently_learning.png" alt="What I'm currently working on or learning" title="What I'm currently working on or learning" height="150" /> <br />
-  I'm currently developing a game in <b>Godot Engine</b> and building my personal <b>portfolio page</b> using <b>Three.js</b> and <b>NextJs</b> with the <b>NextUI</b> framework.
+  I'm currently developing a game in <b>Godot Engine</b> and building my personal portfolio page using Three.js.
 </p>
 
 <br />
