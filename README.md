@@ -9,9 +9,7 @@
 </p>
 
 <p align=center>
-I'm a <b>Frontend Developer</b> with fullstack experience from <img src="https://cdn-icons-png.flaticon.com/512/330/330474.png" width="14"/> Poland, with nearly 4 years of commercial experience.
-
-In my free time, I enjoy exploring game development and working on personal projects.
+I'm a <b>Frontend Developer</b> with fullstack experience from <img src="https://cdn-icons-png.flaticon.com/512/330/330474.png" width="14"/> Poland, with nearly 4 years of commercial experience.</br>In my free time, I enjoy exploring game development and working on personal projects.
 <br /><br />
 Here are technologies I'm most proficient with:
 </p>
