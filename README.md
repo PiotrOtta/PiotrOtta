@@ -9,7 +9,9 @@
 </p>
 
 <p align=center>
-I'm a <b>Full Stack Web Developer</b> from <img src="https://cdn-icons-png.flaticon.com/512/330/330474.png" width="14"/> Poland with a bit over 2 years of experience.<br />In my free time I'm diving into <b>Game Development</b> and working on <b>art commisions</b>.
+I'm a <b>Frontend Developer</b> with fullstack experience from <img src="https://cdn-icons-png.flaticon.com/512/330/330474.png" width="14"/> Poland, with nearly 4 years of commercial experience.
+
+In my free time, I enjoy exploring game development and working on personal projects.
 <br /><br />
 Here are technologies I'm most proficient with:
 </p>
@@ -70,11 +72,11 @@ And here are technologies I used quite recently:
   <br />
 </p> -->
 
-<br />
-<p align="center" id="learing_or_working">
+<!-- <br /> -->
+<!-- <p align="center" id="learing_or_working">
   <img src="what_currently_learning.png" alt="What I'm currently working on or learning" title="What I'm currently working on or learning" height="150" /> <br />
   I'm currently developing a game in <b>Godot Engine</b> and building my personal portfolio page using Three.js.
-</p>
+</p> -->
 
 <br />
 <p align="center" id="contact_me">
